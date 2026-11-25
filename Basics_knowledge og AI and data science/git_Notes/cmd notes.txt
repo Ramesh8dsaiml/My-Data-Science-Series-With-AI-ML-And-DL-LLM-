@@ -1,0 +1,25 @@
+﻿📂 Files aur Folders Manage Karne Ke Liye
+• dir : Files ki list dekhna. Jis folder me aap hain, uski saari files aur folders dikhata hai.
+• cd folder_name : Folder ke andar jana. (Change Directory).
+• cd .. : Ek step piche aana. Apne current folder se bahar aane ke liye.
+• cd \ : Direct main drive me jana. Aap seedhe C: drive ke main page par pahunch jayenge.
+• mkdir folder_name : Naya folder banana. (Make Directory).
+• rmdir folder_name : Khali folder delete karna. (Remove Directory).
+• del file_name.txt : File delete karna. Kisi bhi file ko permanently delete karne ke liye.
+• ren purana_naam naya_naam : Rename karna. File ya folder ka naam badalne ke liye.
+
+📝 File Ke Andar Ka Data Dekhne Ke Liye
+• type file_name.txt : File padhna. File ke andar kya likha hai, wo terminal screen par hi dikh jayega.
+• notepad file_name.txt : Notepad me kholna. Yeh terminal se hi us file ko Notepad app me open kar dega takis aap edit kar sakein.
+
+💻 System ki Information aur Network Check Karne ke Liye
+• systeminfo : Computer ki details. Aapke computer ka RAM, Processor, OS version konsa hai, sab bata dega.
+• ipconfig : Internet / IP Address dekhna. Aapka computer kis network se juda hai aur uski IP kya hai, yeh janne ke liye.
+• ping google.com : Internet check karna. Yeh check karta hai ki aapka internet chal raha hai ya nahi aur connection kitna fast hai.
+• tasklist : Chalu apps ki list. Background me konse software chal rahe hain, unki list dikhata hai.
+
+🛠️ Terminal Screen aur Exit Commands
+• cls : Screen saaf karna. (Clear Screen). Terminal par likha saara purana kachra saaf ho jata hai.
+• help : Commands ki madad. Saare available commands ki ek choti list aur unka matlab dikhata hai.
+• exit : Terminal band karna. Isse Command Prompt windows close ho jati hai.
+
