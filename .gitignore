@@ -14,7 +14,6 @@ venv/
 checkpoints/
 
 LLM 
-Machine Learning
 
 # Python cache
 __pycache__/
