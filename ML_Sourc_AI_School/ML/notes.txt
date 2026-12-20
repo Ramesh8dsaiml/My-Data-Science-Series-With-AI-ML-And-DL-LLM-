@@ -1,1 +1,13 @@
 # important points :
+1. over and under fitting , genralized model 
+2. Bise and variance 
+# 
+# mising data 
+1. resones of missing data 
+2. missing completly ar random 
+3. missing at random 
+4. missing data not at random 
+5. waht is imblanced data 
+# under sampling and up sampling 
+# feature extraction and selection 
+## EDA :--> 
