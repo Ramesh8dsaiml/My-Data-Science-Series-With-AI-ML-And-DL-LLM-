@@ -1,0 +1,100 @@
+# House Price Prediction Using Machine Learning
+
+## 1. Problem Statement
+
+The real estate industry has a large amount of property data, but estimating the correct price of a house can be difficult.
+
+Different factors such as house area, location, number of bedrooms, bathrooms, property age, furnishing and distance from nearby facilities can affect property prices.
+
+Our goal is to build a Machine Learning model that can predict the estimated price of a house based on its features.
+
+We will use a dataset containing 5,000 property records. The dataset also contains missing values, duplicate records, incorrect values and outliers.
+
+We will first clean and analyze the data, prepare useful features, and then train and compare different Linear Regression algorithms to find the best-performing model.
+
+Finally, we will deploy the selected model as a web application where users can enter house details and get an estimated house price.
+
+## 2. Project Objectives
+
+1. Understand the dataset and identify data quality issues.
+2. Clean missing values, duplicates and incorrect data.
+3. Perform Exploratory Data Analysis (EDA).
+4. Understand the relationship between house features and prices.
+5. Perform Feature Engineering and Feature Selection.
+6. Prepare the data for Machine Learning.
+7. Build different Linear Regression models.
+8. Evaluate and compare model performance.
+9. Select the best-performing model.
+10. Deploy the model as a web application.
+
+## 3. Dataset Information
+
+- Dataset Name: House Price Prediction
+- Total Records: 5,000
+- Total Columns: 19
+- Problem Type: Regression
+- Learning Type: Supervised Learning
+- Target Variable: `Price_Lakh`
+
+### Input Features
+
+- Area_sqft
+- City
+- Locality
+- Property_Type
+- Bedrooms
+- Bathrooms
+- Balconies
+- Age_years
+- Floor
+- Total_Floors
+- Parking
+- Furnishing
+- Distance_Metro_km
+- Nearby_School_km
+- Nearby_Hospital_km
+- Possession_Status
+- Listing_Date
+
+## 4. Machine Learning Algorithms
+
+We will implement and compare the following algorithms:
+
+1. Simple Linear Regression
+2. Multiple Linear Regression
+3. Polynomial Regression
+4. Ridge Regression
+5. Lasso Regression
+6. ElasticNet Regression
+
+## 5. Model Evaluation
+
+We will evaluate the models using:
+
+- MAE (Mean Absolute Error)
+- MSE (Mean Squared Error)
+- RMSE (Root Mean Squared Error)
+- R² Score
+- Adjusted R² Score
+- Cross-Validation
+
+We will also analyze training and testing performance to identify overfitting and underfitting.
+
+## 6. Deployment
+
+After selecting the best model, we will develop a user-friendly web application.
+
+Users will be able to:
+- Enter property details.
+- Select the city and property type.
+- Provide house area, bedrooms and other details.
+- Click the Predict button.
+- Get the estimated house price.
+
+We will deploy the application so that users can access it through a web browser.
+
+## 7. Expected Outcome
+
+The final outcome will be an end-to-end Machine Learning project that takes raw property data, performs data preprocessing, trains multiple regression models, compares their performance and predicts house prices.
+
+**Note:** This project uses a synthetic dataset for learning and demonstration. Its predictions are not verified real-estate market valuations.
