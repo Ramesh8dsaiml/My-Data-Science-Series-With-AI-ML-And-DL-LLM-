@@ -47,6 +47,10 @@ scikit-learn
 # httpx
 # streamlit
 
+# Machine Learning Libraries --------------------
+# model decision Libraries --------------------
+mlxtend
+
 
 # # Algorithems --------------------
 # xgboost
